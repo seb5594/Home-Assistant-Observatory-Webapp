@@ -17,3 +17,11 @@
 .banner-actions>a{white-space:nowrap;font-size:10px;display:flex;gap:8px;align-items:center;color:#bad4f2}
 @media (max-width:700px){.projects-banner{flex-wrap:wrap}.banner-actions{margin-left:0;justify-content:flex-start}}
 .banner-actions .button{background:#ffffff14;border-color:#ffffff2e;color:#e6f1ff;font-weight:600}.banner-actions .button:hover{background:#ffffff26;border-color:#ffffff4d}
+
+/* Shared Home Assistant web UI footer. */
+.app-footer{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:25px 0 29px;text-align:center;font-size:9px;color:var(--muted)}
+.app-footer-actions,.app-footer-attribution{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 12px}
+.app-footer a{color:inherit;text-decoration:none}
+.app-footer a:hover,.app-footer a:focus-visible{color:var(--blue);text-decoration:underline}
+.app-footer-button{border:1px solid var(--border);border-radius:5px;padding:7px 10px;background:var(--surface)}
+@media(max-width:640px){.app-footer-actions,.app-footer-attribution{flex-direction:column;align-items:stretch}.app-footer-button{text-align:center}}
